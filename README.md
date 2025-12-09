@@ -1,4 +1,7 @@
 # README - Giải Bài Toán 8 Quân Xe
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Pygame](https://img.shields.io/badge/Library-Pygame-yellow)
+![Algorithm](https://img.shields.io/badge/Algorithm-AI%20Search-red)
 
 ## Mục Lục
 
